@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Node
+node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-error.log*
+
+# Database / local artifacts
+*.sqlite3
+*.db
+.pgdata/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

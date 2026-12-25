@@ -1,0 +1,21 @@
+location,state,latitude,longitude,observation_date,elevation_m,slope_deg,rainfall_same_day_mm,rainfall_3day_mm,rainfall_7day_mm,soil_moisture_pct,landslide_history_5km,label,data_source
+Gangtok,Sikkim,27.3389,88.6065,2024-06-12,1650,28.0,64.2,142.5,230.8,78.0,3,1,synthetic
+Gangtok,Sikkim,27.3389,88.6065,2024-06-20,1650,28.0,12.0,38.0,80.0,62.0,1,0,synthetic
+Aizawl,Mizoram,23.7271,92.7176,2024-07-03,1132,35.0,92.0,210.0,310.0,88.0,5,1,synthetic
+Aizawl,Mizoram,23.7271,92.7176,2024-07-15,1132,35.0,8.0,25.0,48.0,70.0,4,0,synthetic
+Shillong,Meghalaya,25.5788,91.8933,2024-06-18,1496,30.0,70.0,160.0,250.0,85.0,4,1,synthetic
+Shillong,Meghalaya,25.5788,91.8933,2024-09-02,1496,30.0,18.0,40.0,92.0,66.0,2,0,synthetic
+Imphal,Manipur,24.8170,93.9368,2024-05-22,786,8.0,42.0,70.0,120.0,48.0,0,0,synthetic
+Imphal,Manipur,24.8170,93.9368,2024-07-28,786,8.0,88.0,180.0,260.0,82.0,1,1,synthetic
+Itanagar,Arunachal Pradesh,27.0844,93.6053,2024-06-30,440,18.0,55.0,110.0,190.0,65.0,1,0,synthetic
+Itanagar,Arunachal Pradesh,27.0844,93.6053,2024-08-14,440,18.0,96.0,200.0,320.0,84.0,2,1,synthetic
+Agartala,Tripura,23.8315,91.2868,2024-06-05,12,5.0,30.0,55.0,90.0,55.0,0,0,synthetic
+Guwahati,Assam,26.1445,91.7362,2024-07-10,55,12.0,75.0,140.0,210.0,72.0,1,1,synthetic
+Tawang,Arunachal Pradesh,27.5861,91.8594,2024-07-01,3048,38.0,80.0,175.0,280.0,80.0,3,1,synthetic
+Tawang,Arunachal Pradesh,27.5861,91.8594,2024-10-12,3048,38.0,5.0,15.0,30.0,45.0,0,0,synthetic
+Cherrapunji,Meghalaya,25.3000,91.7000,2024-06-25,1484,32.0,150.0,340.0,520.0,90.0,4,1,synthetic
+Cherrapunji,Meghalaya,25.3000,91.7000,2024-11-08,1484,32.0,10.0,25.0,60.0,72.0,1,0,synthetic
+Kohima,Nagaland,25.6751,94.1086,2024-07-19,1444,22.0,60.0,120.0,180.0,62.0,2,0,synthetic
+Lunglei,Mizoram,22.8870,92.7360,2024-08-02,722,26.0,85.0,190.0,300.0,80.0,3,1,synthetic
+Namchi,Sikkim,27.1667,88.3500,2024-06-09,1315,25.0,58.0,130.0,205.0,76.0,1,1,synthetic
+Ukhrul,Manipur,25.0480,94.3580,2024-09-17,1662,30.0,35.0,70.0,110.0,58.0,0,0,synthetic
